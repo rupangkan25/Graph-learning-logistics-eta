@@ -1,0 +1,4 @@
+evidence_class,examples,interpretation
+Observed evidence,"Observed travel time, matched route-type differences, graph exposure and burden",Descriptive evidence from historical data
+Model-derived estimate,"CatBoost, Node2Vec, and GraphSAGE predictions and contrasts","Predictive association, not causal effect"
+Scenario assumption,"10%, 20%, and 30% proportional burden reductions","Planning calculation, not forecast or savings"

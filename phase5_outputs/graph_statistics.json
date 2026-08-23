@@ -1,0 +1,14 @@
+{
+  "full_nodes": 1657,
+  "full_edges": 2783,
+  "training_nodes": 1539,
+  "training_edges": 2388,
+  "weak_components": 64,
+  "strong_components": 545,
+  "isolated_nodes": 0,
+  "density": 0.0010142157848856703,
+  "full_in_degree_mean": 1.67954133977067,
+  "full_out_degree_mean": 1.67954133977067,
+  "full_in_degree_p95": 4.0,
+  "full_out_degree_p95": 4.0
+}

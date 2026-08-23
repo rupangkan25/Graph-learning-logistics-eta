@@ -1,0 +1,46 @@
+entity_type,target,scenario_reduction,baseline_affected_od_leg_volume,baseline_burden_above_proxy_minutes,baseline_proxy_delayed_volume,scenario_burden_minutes_reduced,scenario_burden_minutes_remaining,burden_affected_od_legs_remaining,gap_scenario_proxy_delayed_volume,gap_scenario_proxy_delayed_legs_avoided,gap_scenario_proxy_delayed_rate,gap_scenario_actual_excess_minutes_remaining,scenario_type
+hub,IND421302AAG,0.1,1404,257908.6,1404,25790.86,232117.74,1404,1404,0,1.0,278748.9,assumption: proportional burden/gap reduction
+hub,IND421302AAG,0.2,1404,257908.6,1404,51581.72,206326.88,1404,1403,1,0.9992877492877493,247776.80000000002,assumption: proportional burden/gap reduction
+hub,IND421302AAG,0.3,1404,257908.6,1404,77372.58,180536.02000000002,1404,1403,1,0.9992877492877493,216804.69999999998,assumption: proportional burden/gap reduction
+hub,IND712311AAA,0.1,481,181146.40000000002,481,18114.640000000003,163031.76,481,481,0,1.0,187610.4,assumption: proportional burden/gap reduction
+hub,IND712311AAA,0.2,481,181146.40000000002,481,36229.280000000006,144917.12000000002,481,481,0,1.0,166764.80000000002,assumption: proportional burden/gap reduction
+hub,IND712311AAA,0.3,481,181146.40000000002,481,54343.920000000006,126802.48000000001,481,481,0,1.0,145919.19999999998,assumption: proportional burden/gap reduction
+hub,IND600056AAB,0.1,541,49097.200000000004,541,4909.72,44187.48,541,540,1,0.9981515711645101,55539.0,assumption: proportional burden/gap reduction
+hub,IND600056AAB,0.2,541,49097.200000000004,541,9819.44,39277.76,541,540,1,0.9981515711645101,49368.0,assumption: proportional burden/gap reduction
+hub,IND600056AAB,0.3,541,49097.200000000004,541,14729.160000000002,34368.04,541,537,4,0.9926062846580407,43197.0,assumption: proportional burden/gap reduction
+hub,IND395023AAA,0.1,174,45892.4,174,4589.240000000001,41303.16,174,174,0,1.0,52344.0,assumption: proportional burden/gap reduction
+hub,IND395023AAA,0.2,174,45892.4,174,9178.480000000001,36713.92,174,174,0,1.0,46528.0,assumption: proportional burden/gap reduction
+hub,IND395023AAA,0.3,174,45892.4,174,13767.72,32124.68,174,174,0,1.0,40712.0,assumption: proportional burden/gap reduction
+hub,IND462022AAA,0.1,266,66673.0,266,6667.3,60005.7,266,266,0,1.0,73484.1,assumption: proportional burden/gap reduction
+hub,IND462022AAA,0.2,266,66673.0,266,13334.6,53338.4,266,266,0,1.0,65319.200000000004,assumption: proportional burden/gap reduction
+hub,IND462022AAA,0.3,266,66673.0,266,20001.899999999998,46671.100000000006,266,265,1,0.9962406015037594,57154.299999999996,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND160002AAC,0.1,58,15957.599999999999,58,1595.76,14361.839999999998,58,58,0,1.0,16577.100000000002,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND160002AAC,0.2,58,15957.599999999999,58,3191.52,12766.079999999998,58,58,0,1.0,14735.2,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND160002AAC,0.3,58,15957.599999999999,58,4787.28,11170.32,58,58,0,1.0,12893.3,assumption: proportional burden/gap reduction
+corridor,IND400072AAD -> IND421302AAG,0.1,99,5526.800000000001,99,552.6800000000002,4974.120000000001,99,99,0,1.0,5346.0,assumption: proportional burden/gap reduction
+corridor,IND400072AAD -> IND421302AAG,0.2,99,5526.800000000001,99,1105.3600000000004,4421.4400000000005,99,99,0,1.0,4752.0,assumption: proportional burden/gap reduction
+corridor,IND400072AAD -> IND421302AAG,0.3,99,5526.800000000001,99,1658.0400000000002,3868.760000000001,99,99,0,1.0,4158.0,assumption: proportional burden/gap reduction
+corridor,IND847226AAA -> IND842001AAA,0.1,21,13516.199999999999,21,1351.62,12164.579999999998,21,21,0,1.0,12481.2,assumption: proportional burden/gap reduction
+corridor,IND847226AAA -> IND842001AAA,0.2,21,13516.199999999999,21,2703.24,10812.96,21,21,0,1.0,11094.400000000001,assumption: proportional burden/gap reduction
+corridor,IND847226AAA -> IND842001AAA,0.3,21,13516.199999999999,21,4054.8599999999997,9461.34,21,21,0,1.0,9707.599999999999,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND712311AAA,0.1,48,45887.600000000006,48,4588.760000000001,41298.840000000004,48,48,0,1.0,50075.1,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND712311AAA,0.2,48,45887.600000000006,48,9177.520000000002,36710.08,48,48,0,1.0,44511.200000000004,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND712311AAA,0.3,48,45887.600000000006,48,13766.28,32121.320000000007,48,48,0,1.0,38947.299999999996,assumption: proportional burden/gap reduction
+corridor,IND400072AAB -> IND421302AAG,0.1,63,4069.0000000000005,63,406.9000000000001,3662.1000000000004,63,63,0,1.0,3921.3,assumption: proportional burden/gap reduction
+corridor,IND400072AAB -> IND421302AAG,0.2,63,4069.0000000000005,63,813.8000000000002,3255.2000000000003,63,63,0,1.0,3485.6000000000004,assumption: proportional burden/gap reduction
+corridor,IND400072AAB -> IND421302AAG,0.3,63,4069.0000000000005,63,1220.7,2848.3,63,63,0,1.0,3049.8999999999996,assumption: proportional burden/gap reduction
+corridor,IND421302AAG -> IND401104AAA,0.1,78,3976.9999999999995,78,397.7,3579.2999999999997,78,78,0,1.0,3924.9,assumption: proportional burden/gap reduction
+corridor,IND421302AAG -> IND401104AAA,0.2,78,3976.9999999999995,78,795.4,3181.5999999999995,78,78,0,1.0,3488.8,assumption: proportional burden/gap reduction
+corridor,IND421302AAG -> IND401104AAA,0.3,78,3976.9999999999995,78,1193.1,2783.8999999999996,78,78,0,1.0,3052.7,assumption: proportional burden/gap reduction
+corridor,IND160002AAC -> IND000000ACB,0.1,66,13063.800000000001,66,1306.38,11757.420000000002,66,66,0,1.0,14270.4,assumption: proportional burden/gap reduction
+corridor,IND160002AAC -> IND000000ACB,0.2,66,13063.800000000001,66,2612.76,10451.04,66,66,0,1.0,12684.800000000001,assumption: proportional burden/gap reduction
+corridor,IND160002AAC -> IND000000ACB,0.3,66,13063.800000000001,66,3919.1400000000003,9144.66,66,66,0,1.0,11099.199999999999,assumption: proportional burden/gap reduction
+corridor,IND421302AAG -> IND411033AAA,0.1,72,7707.4,72,770.74,6936.66,72,72,0,1.0,8197.2,assumption: proportional burden/gap reduction
+corridor,IND421302AAG -> IND411033AAA,0.2,72,7707.4,72,1541.48,6165.92,72,72,0,1.0,7286.400000000001,assumption: proportional burden/gap reduction
+corridor,IND421302AAG -> IND411033AAA,0.3,72,7707.4,72,2312.22,5395.18,72,72,0,1.0,6375.599999999999,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND562132AAA,0.1,66,71657.00000000001,66,7165.700000000002,64491.30000000001,66,66,0,1.0,82411.2,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND562132AAA,0.2,66,71657.00000000001,66,14331.400000000003,57325.60000000001,66,66,0,1.0,73254.40000000001,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND562132AAA,0.3,66,71657.00000000001,66,21497.100000000002,50159.90000000001,66,66,0,1.0,64097.6,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND131028AAB,0.1,92,9156.0,92,915.6,8240.4,92,92,0,1.0,9854.1,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND131028AAB,0.2,92,9156.0,92,1831.2,7324.8,92,92,0,1.0,8759.2,assumption: proportional burden/gap reduction
+corridor,IND000000ACB -> IND131028AAB,0.3,92,9156.0,92,2746.7999999999997,6409.200000000001,92,92,0,1.0,7664.299999999999,assumption: proportional burden/gap reduction

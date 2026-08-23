@@ -1,0 +1,4 @@
+rank,entity_type,target,intervention,priority_basis,baseline_burden_minutes,30_percent_burden_reduction_minutes,required_validation
+1,hub,IND421302AAG,facility/process improvement,highest affected-volume and structural/burden combination,257908.6,77372.58,"facility scan timestamps, receiving/dispatch timestamps, queue dwell, sort events, capacity proxies"
+2,hub,IND712311AAA,facility/process improvement,highest affected-volume and structural/burden combination,181146.40000000002,54343.920000000006,"facility scan timestamps, receiving/dispatch timestamps, queue dwell, sort events, capacity proxies"
+3,corridor,IND000000ACB -> IND562132AAA,scheduling/cutoff and corridor operating-window test,highest combined corridor burden and exposure ranking,71657.0,21497.1,"scheduled/actual departure, cutoff adherence, handoffs, missed connections, delay reasons"

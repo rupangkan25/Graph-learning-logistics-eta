@@ -1,0 +1,9 @@
+{
+  "mean": -2.870566231187972,
+  "median": -8.606279696785094,
+  "underprediction_rate": 0.3434847055652877,
+  "overprediction_rate": 0.6565152944347123,
+  "p90_absolute_error": 90.00262873328484,
+  "p95_absolute_error": 138.17533696936948,
+  "max_absolute_error": 2355.6780752278255
+}

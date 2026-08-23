@@ -1,0 +1,23 @@
+{
+  "phase": 9,
+  "proxy_threshold": 1.2,
+  "scenario_reduction_rates": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "scenario_types": {
+    "burden": "proportional reduction in above-proxy burden",
+    "gap": "proportional reduction in positive actual-minus-OSRM gap followed by proxy recomputation"
+  },
+  "observed_statistics_source": "validated Phase 5 canonical OD-leg dataset",
+  "structural_statistics_source": "Phase 5 training-history graph",
+  "model_derived_estimates_used": false,
+  "revenue_impact_calculable": false,
+  "totals": {
+    "od_legs": 26369,
+    "delayed_legs": 25005,
+    "delayed_rate": 0.9482725928173233,
+    "burden_minutes": 2436147.8
+  }
+}

@@ -1,0 +1,43 @@
+column,role,source,prediction_time_available,predictive_feature,leakage_control
+osrm_time,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+osrm_distance,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+route_type,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+source_center,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+destination_center,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+route_schedule_uuid,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+is_cutoff,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+trip_creation_hour,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+trip_creation_dayofweek,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+trip_creation_month,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+trip_creation_is_weekend,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+od_start_hour,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+od_start_dayofweek,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+od_start_month,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+od_start_is_weekend,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+cutoff_timestamp_hour,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+cutoff_timestamp_dayofweek,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+cutoff_timestamp_month,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+cutoff_timestamp_is_weekend,phase2_allowed_feature,Phase 2 frozen modeling dataset,True,True,Frozen Phase 2 contract
+graph_source_in_degree,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_source_out_degree,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_source_betweenness,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_source_clustering,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_destination_in_degree,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_destination_out_degree,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_destination_betweenness,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+graph_destination_clustering,structural_graph_feature,Training-history directed graph,True,True,Graph built from training split only
+hist_corridor_count,historical_corridor_feature,Earlier training OD legs only,True,True,Causal history; current/future targets excluded
+hist_corridor_median_delay_ratio,historical_corridor_feature,Earlier training OD legs only,True,True,Causal history; current/future targets excluded
+hist_corridor_median_excess_time,historical_corridor_feature,Earlier training OD legs only,True,True,Causal history; current/future targets excluded
+hist_corridor_high_deviation_rate,historical_corridor_feature,Earlier training OD legs only,True,True,Causal history; current/future targets excluded
+hist_corridor_median_actual_time,historical_corridor_feature,Earlier training OD legs only,True,True,Causal history; current/future targets excluded
+hist_corridor_has_history,historical_corridor_feature,Earlier training OD legs only,True,True,Causal history; current/future targets excluded
+actual_time,forbidden,actual_time,False,False,Phase 2 leakage blacklist
+factor,forbidden,factor,False,False,Phase 2 leakage blacklist
+segment_actual_time,forbidden,segment_actual_time,False,False,Phase 2 leakage blacklist
+od_end_time,forbidden,od_end_time,False,False,Phase 2 leakage blacklist
+actual_distance_to_destination,forbidden,actual_distance_to_destination,False,False,Phase 2 leakage blacklist
+segment_osrm_time,forbidden,segment_osrm_time,False,False,Phase 2 leakage blacklist
+segment_osrm_distance,forbidden,segment_osrm_distance,False,False,Phase 2 leakage blacklist
+cutoff_factor,forbidden,cutoff_factor,False,False,Phase 2 leakage blacklist
+delay_ratio,forbidden,delay_ratio,False,False,Phase 2 leakage blacklist

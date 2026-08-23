@@ -1,0 +1,3 @@
+comparison,ftl_n,carting_n,ftl_mean_actual_time,carting_mean_actual_time,difference_ftl_minus_carting_minutes,evidence
+"all observations, volume-weighted",13940,12429,299.23156384505023,90.16509775524982,209.06646608980043,descriptive only; confounded by OD mix
+"matched OD pairs, equal-pair-weighted",270,304,146.25804293342048,143.16251571041366,3.095527223006852,observational; uncertainty bootstrapped across 23 OD pairs

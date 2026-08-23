@@ -1,0 +1,18 @@
+{
+  "evaluation_split": "test",
+  "prediction": "osrm_time",
+  "target": "actual_time",
+  "test_rows": 7421,
+  "metrics": {
+    "n": 7421,
+    "mae": 107.75771459372052,
+    "rmse": 248.14398876286117,
+    "median_absolute_error": 39.0,
+    "p90_absolute_error": 217.0,
+    "p95_absolute_error": 494.0,
+    "within_15_percent": 0.04379463684139604,
+    "mean_actual_time": 194.03422719310066,
+    "mean_osrm_time": 86.61528095943943,
+    "median_delay_ratio": 2.0
+  }
+}

@@ -1,0 +1,9 @@
+measure,value,source_phase
+Raw observations,144867,Phase 1
+Unique trips,14817,Phase 1
+Canonical OD legs,26369,Phase 1/2
+Facilities,1657,Phase 1/5
+Directed corridors,2783,Phase 1/5
+Train rows,14999,Phase 2
+Validation rows,3949,Phase 2
+Test rows,7421,Phase 2

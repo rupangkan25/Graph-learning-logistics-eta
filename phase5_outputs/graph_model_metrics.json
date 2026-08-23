@@ -1,0 +1,206 @@
+{
+  "summary": {
+    "catboost_baseline": {
+      "validation": {
+        "n": 3949,
+        "mae": 37.793721483763065,
+        "rmse": 76.90382250249627,
+        "median_absolute_error": 18.607751634910215,
+        "p90_absolute_error": 83.6828766308322,
+        "p95_absolute_error": 129.07700029748665,
+        "within_15_percent": 0.4102304380855913
+      },
+      "test": {
+        "n": 7421,
+        "mae": 42.276962346928784,
+        "rmse": 100.90282606132911,
+        "median_absolute_error": 19.32898157755426,
+        "p90_absolute_error": 90.00262873328484,
+        "p95_absolute_error": 138.17533696936948,
+        "within_15_percent": 0.3659884112653281
+      }
+    },
+    "catboost_structural_graph": {
+      "validation": {
+        "n": 3949,
+        "mae": 36.292044617657055,
+        "rmse": 74.37531280250761,
+        "median_absolute_error": 17.50122854651454,
+        "p90_absolute_error": 82.25134928650891,
+        "p95_absolute_error": 125.22674949482807,
+        "within_15_percent": 0.4320081033172955
+      },
+      "test": {
+        "n": 7421,
+        "mae": 39.26609836670153,
+        "rmse": 95.14582009230553,
+        "median_absolute_error": 17.73888603846551,
+        "p90_absolute_error": 81.45616915758887,
+        "p95_absolute_error": 129.25660845258233,
+        "within_15_percent": 0.387683600592912
+      },
+      "best_iteration": 1499,
+      "feature_count": 27
+    },
+    "catboost_corridor_history": {
+      "validation": {
+        "n": 3949,
+        "mae": 34.70228945256878,
+        "rmse": 77.07140871642693,
+        "median_absolute_error": 14.992474688013687,
+        "p90_absolute_error": 76.29949906684097,
+        "p95_absolute_error": 126.15647056555737,
+        "within_15_percent": 0.47151177513294507
+      },
+      "test": {
+        "n": 7421,
+        "mae": 37.89127550248711,
+        "rmse": 94.60018239371304,
+        "median_absolute_error": 16.84263857015071,
+        "p90_absolute_error": 76.8520918772432,
+        "p95_absolute_error": 129.11085984287524,
+        "within_15_percent": 0.4089745317342676
+      },
+      "best_iteration": 377,
+      "feature_count": 25
+    },
+    "catboost_all_graph": {
+      "validation": {
+        "n": 3949,
+        "mae": 33.953462931422926,
+        "rmse": 75.1665727331744,
+        "median_absolute_error": 15.740845041330545,
+        "p90_absolute_error": 71.01669212904937,
+        "p95_absolute_error": 122.08085991756337,
+        "within_15_percent": 0.4573309698657888
+      },
+      "test": {
+        "n": 7421,
+        "mae": 37.234421845243965,
+        "rmse": 93.24299406297075,
+        "median_absolute_error": 16.78250073484938,
+        "p90_absolute_error": 74.84912203424744,
+        "p95_absolute_error": 128.10599915597078,
+        "within_15_percent": 0.4083007680905538
+      },
+      "best_iteration": 280,
+      "feature_count": 33
+    }
+  },
+  "feature_sets": {
+    "catboost_structural_graph": [
+      "osrm_time",
+      "osrm_distance",
+      "route_type",
+      "source_center",
+      "destination_center",
+      "route_schedule_uuid",
+      "is_cutoff",
+      "trip_creation_hour",
+      "trip_creation_dayofweek",
+      "trip_creation_month",
+      "trip_creation_is_weekend",
+      "od_start_hour",
+      "od_start_dayofweek",
+      "od_start_month",
+      "od_start_is_weekend",
+      "cutoff_timestamp_hour",
+      "cutoff_timestamp_dayofweek",
+      "cutoff_timestamp_month",
+      "cutoff_timestamp_is_weekend",
+      "graph_source_in_degree",
+      "graph_source_out_degree",
+      "graph_source_betweenness",
+      "graph_source_clustering",
+      "graph_destination_in_degree",
+      "graph_destination_out_degree",
+      "graph_destination_betweenness",
+      "graph_destination_clustering"
+    ],
+    "catboost_corridor_history": [
+      "osrm_time",
+      "osrm_distance",
+      "route_type",
+      "source_center",
+      "destination_center",
+      "route_schedule_uuid",
+      "is_cutoff",
+      "trip_creation_hour",
+      "trip_creation_dayofweek",
+      "trip_creation_month",
+      "trip_creation_is_weekend",
+      "od_start_hour",
+      "od_start_dayofweek",
+      "od_start_month",
+      "od_start_is_weekend",
+      "cutoff_timestamp_hour",
+      "cutoff_timestamp_dayofweek",
+      "cutoff_timestamp_month",
+      "cutoff_timestamp_is_weekend",
+      "hist_corridor_count",
+      "hist_corridor_median_delay_ratio",
+      "hist_corridor_median_excess_time",
+      "hist_corridor_high_deviation_rate",
+      "hist_corridor_median_actual_time",
+      "hist_corridor_has_history"
+    ],
+    "catboost_all_graph": [
+      "osrm_time",
+      "osrm_distance",
+      "route_type",
+      "source_center",
+      "destination_center",
+      "route_schedule_uuid",
+      "is_cutoff",
+      "trip_creation_hour",
+      "trip_creation_dayofweek",
+      "trip_creation_month",
+      "trip_creation_is_weekend",
+      "od_start_hour",
+      "od_start_dayofweek",
+      "od_start_month",
+      "od_start_is_weekend",
+      "cutoff_timestamp_hour",
+      "cutoff_timestamp_dayofweek",
+      "cutoff_timestamp_month",
+      "cutoff_timestamp_is_weekend",
+      "graph_source_in_degree",
+      "graph_source_out_degree",
+      "graph_source_betweenness",
+      "graph_source_clustering",
+      "graph_destination_in_degree",
+      "graph_destination_out_degree",
+      "graph_destination_betweenness",
+      "graph_destination_clustering",
+      "hist_corridor_count",
+      "hist_corridor_median_delay_ratio",
+      "hist_corridor_median_excess_time",
+      "hist_corridor_high_deviation_rate",
+      "hist_corridor_median_actual_time",
+      "hist_corridor_has_history"
+    ]
+  },
+  "structural_features": [
+    "graph_source_in_degree",
+    "graph_source_out_degree",
+    "graph_source_betweenness",
+    "graph_source_clustering",
+    "graph_destination_in_degree",
+    "graph_destination_out_degree",
+    "graph_destination_betweenness",
+    "graph_destination_clustering"
+  ],
+  "corridor_features": [
+    "hist_corridor_count",
+    "hist_corridor_median_delay_ratio",
+    "hist_corridor_median_excess_time",
+    "hist_corridor_high_deviation_rate",
+    "hist_corridor_median_actual_time",
+    "hist_corridor_has_history"
+  ],
+  "split_counts": {
+    "train": 14999,
+    "test": 7421,
+    "validation": 3949
+  }
+}

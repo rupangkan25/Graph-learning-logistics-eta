@@ -1,0 +1,5 @@
+item,value,uncertainty,classification
+matched OD evidence,23.0,bootstrap 95% CI across matched OD-pair mean differences,observed
+equal-pair-weighted observed difference FTL minus Carting,3.095527223006852,-5.7781 to 13.7972 minutes (95% CI),observed
+route-type counterfactual contrast,13.938031196594238,model-derived; inherits GraphSAGE model and feature assumptions,model-derived
+decision margin,5.0,"rule threshold, not statistically estimated",scenario/decision assumption

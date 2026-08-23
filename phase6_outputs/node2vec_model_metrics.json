@@ -1,0 +1,231 @@
+{
+  "results": {
+    "catboost_baseline": {
+      "test": {
+        "mae": 42.276962346928784,
+        "rmse": 100.90282606132912,
+        "median_absolute_error": 19.32898157755426,
+        "p90_absolute_error": 90.00262873328484,
+        "p95_absolute_error": 138.17533696936948,
+        "within_15_percent": 0.3659884112653281
+      }
+    },
+    "catboost_structural_graph": {
+      "test": {
+        "mae": 39.26609836670153,
+        "rmse": 95.14582009230551,
+        "median_absolute_error": 17.73888603846551,
+        "p90_absolute_error": 81.45616915758887,
+        "p95_absolute_error": 129.25660845258233,
+        "within_15_percent": 0.387683600592912
+      }
+    },
+    "catboost_corridor_history": {
+      "test": {
+        "mae": 37.89127550248711,
+        "rmse": 94.60018239371304,
+        "median_absolute_error": 16.84263857015071,
+        "p90_absolute_error": 76.8520918772432,
+        "p95_absolute_error": 129.11085984287524,
+        "within_15_percent": 0.4089745317342676
+      }
+    },
+    "catboost_all_graph": {
+      "test": {
+        "mae": 37.234421845243965,
+        "rmse": 93.24299406297077,
+        "median_absolute_error": 16.78250073484938,
+        "p90_absolute_error": 74.84912203424744,
+        "p95_absolute_error": 128.10599915597078,
+        "within_15_percent": 0.4083007680905538
+      }
+    },
+    "catboost_node2vec": {
+      "validation": {
+        "n": 3949,
+        "mae": 34.16161094912474,
+        "rmse": 74.4672444311205,
+        "median_absolute_error": 15.692432408616497,
+        "p90_absolute_error": 72.4177269169038,
+        "p95_absolute_error": 124.12285984723394,
+        "within_15_percent": 0.44897442390478604
+      },
+      "test": {
+        "n": 7421,
+        "mae": 36.803552729227654,
+        "rmse": 92.35176420467019,
+        "median_absolute_error": 16.987647332901716,
+        "p90_absolute_error": 71.11057835602833,
+        "p95_absolute_error": 124.96021722896319,
+        "within_15_percent": 0.41099582266540896
+      },
+      "best_iteration": 538,
+      "feature_count": 99
+    },
+    "catboost_node2vec_dim16": {
+      "validation": {
+        "n": 3949,
+        "mae": 33.89444996422937,
+        "rmse": 73.46895834159339,
+        "median_absolute_error": 15.72879024848396,
+        "p90_absolute_error": 71.75819858551127,
+        "p95_absolute_error": 120.32426118572944,
+        "within_15_percent": 0.4626487718409724
+      },
+      "test": {
+        "n": 7421,
+        "mae": 36.31124838723067,
+        "rmse": 90.11135155266373,
+        "median_absolute_error": 16.603212041466378,
+        "p90_absolute_error": 71.95148785062761,
+        "p95_absolute_error": 126.59565438657333,
+        "within_15_percent": 0.41490365179894895
+      },
+      "best_iteration": 643,
+      "feature_count": 67
+    },
+    "catboost_node2vec_dim64": {
+      "validation": {
+        "n": 3949,
+        "mae": 33.98623643624202,
+        "rmse": 73.37886093033411,
+        "median_absolute_error": 15.734344193508292,
+        "p90_absolute_error": 73.19124635835273,
+        "p95_absolute_error": 121.45603758897235,
+        "within_15_percent": 0.46923271714358067
+      },
+      "test": {
+        "n": 7421,
+        "mae": 36.23055039539421,
+        "rmse": 90.68038422509728,
+        "median_absolute_error": 16.647112625683747,
+        "p90_absolute_error": 73.00702290651836,
+        "p95_absolute_error": 123.258525394424,
+        "within_15_percent": 0.4185419754750034
+      },
+      "best_iteration": 598,
+      "feature_count": 163
+    }
+  },
+  "main_dimension": 32,
+  "sensitivity_dimensions": [
+    16,
+    64
+  ],
+  "feature_sets": {
+    "catboost_node2vec": [
+      "osrm_time",
+      "osrm_distance",
+      "route_type",
+      "source_center",
+      "destination_center",
+      "route_schedule_uuid",
+      "is_cutoff",
+      "trip_creation_hour",
+      "trip_creation_dayofweek",
+      "trip_creation_month",
+      "trip_creation_is_weekend",
+      "od_start_hour",
+      "od_start_dayofweek",
+      "od_start_month",
+      "od_start_is_weekend",
+      "cutoff_timestamp_hour",
+      "cutoff_timestamp_dayofweek",
+      "cutoff_timestamp_month",
+      "cutoff_timestamp_is_weekend",
+      "graph_source_in_degree",
+      "graph_source_out_degree",
+      "graph_source_betweenness",
+      "graph_source_clustering",
+      "graph_destination_in_degree",
+      "graph_destination_out_degree",
+      "graph_destination_betweenness",
+      "graph_destination_clustering",
+      "hist_corridor_count",
+      "hist_corridor_median_delay_ratio",
+      "hist_corridor_median_excess_time",
+      "hist_corridor_high_deviation_rate",
+      "hist_corridor_median_actual_time",
+      "hist_corridor_has_history",
+      "node2vec_source_00",
+      "node2vec_source_01",
+      "node2vec_source_02",
+      "node2vec_source_03",
+      "node2vec_source_04",
+      "node2vec_source_05",
+      "node2vec_source_06",
+      "node2vec_source_07",
+      "node2vec_source_08",
+      "node2vec_source_09",
+      "node2vec_source_10",
+      "node2vec_source_11",
+      "node2vec_source_12",
+      "node2vec_source_13",
+      "node2vec_source_14",
+      "node2vec_source_15",
+      "node2vec_source_16",
+      "node2vec_source_17",
+      "node2vec_source_18",
+      "node2vec_source_19",
+      "node2vec_source_20",
+      "node2vec_source_21",
+      "node2vec_source_22",
+      "node2vec_source_23",
+      "node2vec_source_24",
+      "node2vec_source_25",
+      "node2vec_source_26",
+      "node2vec_source_27",
+      "node2vec_source_28",
+      "node2vec_source_29",
+      "node2vec_source_30",
+      "node2vec_source_31",
+      "node2vec_destination_00",
+      "node2vec_destination_01",
+      "node2vec_destination_02",
+      "node2vec_destination_03",
+      "node2vec_destination_04",
+      "node2vec_destination_05",
+      "node2vec_destination_06",
+      "node2vec_destination_07",
+      "node2vec_destination_08",
+      "node2vec_destination_09",
+      "node2vec_destination_10",
+      "node2vec_destination_11",
+      "node2vec_destination_12",
+      "node2vec_destination_13",
+      "node2vec_destination_14",
+      "node2vec_destination_15",
+      "node2vec_destination_16",
+      "node2vec_destination_17",
+      "node2vec_destination_18",
+      "node2vec_destination_19",
+      "node2vec_destination_20",
+      "node2vec_destination_21",
+      "node2vec_destination_22",
+      "node2vec_destination_23",
+      "node2vec_destination_24",
+      "node2vec_destination_25",
+      "node2vec_destination_26",
+      "node2vec_destination_27",
+      "node2vec_destination_28",
+      "node2vec_destination_29",
+      "node2vec_destination_30",
+      "node2vec_destination_31",
+      "node2vec_source_has_embedding",
+      "node2vec_destination_has_embedding"
+    ]
+  },
+  "split_counts": {
+    "train": 14999,
+    "test": 7421,
+    "validation": 3949
+  },
+  "leakage_audit": {
+    "graph_source": "training-history graph only",
+    "node2vec_targets_used": false,
+    "validation_or_test_targets_used": false,
+    "future_observations_used": false,
+    "raw_row_index_used_as_feature": false,
+    "forbidden_features_used": []
+  }
+}

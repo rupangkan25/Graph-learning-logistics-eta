@@ -1,0 +1,39 @@
+column,role,source,prediction_time_available,predictive_feature,reason
+od_leg_id,metadata,od_leg_id,True,False,"Provenance, grouping, split, or audit only"
+trip_uuid,metadata,trip_uuid,True,False,"Provenance, grouping, split, or audit only"
+_raw_row_index,metadata,_raw_row_index,True,False,"Provenance, grouping, split, or audit only"
+data,metadata,data,True,False,"Provenance, grouping, split, or audit only"
+split,metadata,split,True,False,"Provenance, grouping, split, or audit only"
+trip_creation_time,metadata,trip_creation_time,True,False,"Provenance, grouping, split, or audit only"
+od_start_time,metadata,od_start_time,True,False,"Provenance, grouping, split, or audit only"
+cutoff_timestamp,metadata,cutoff_timestamp,True,False,"Provenance, grouping, split, or audit only"
+actual_time,target,canonical actual_time,False,False,Prediction target; never an input feature
+osrm_time,allowed_feature,osrm_time,True,True,Frozen Phase 2 feature contract
+osrm_distance,allowed_feature,osrm_distance,True,True,Frozen Phase 2 feature contract
+route_type,allowed_feature,route_type,True,True,Frozen Phase 2 feature contract
+source_center,allowed_feature,source_center,True,True,Frozen Phase 2 feature contract
+destination_center,allowed_feature,destination_center,True,True,Frozen Phase 2 feature contract
+route_schedule_uuid,allowed_feature,route_schedule_uuid,True,True,Frozen Phase 2 feature contract
+is_cutoff,allowed_feature,is_cutoff,True,True,Frozen Phase 2 feature contract
+trip_creation_hour,allowed_feature,trip_creation_time,True,True,Derived from a prediction-time timestamp
+trip_creation_dayofweek,allowed_feature,trip_creation_time,True,True,Derived from a prediction-time timestamp
+trip_creation_month,allowed_feature,trip_creation_time,True,True,Derived from a prediction-time timestamp
+trip_creation_is_weekend,allowed_feature,trip_creation_time,True,True,Derived from a prediction-time timestamp
+od_start_hour,allowed_feature,od_start_time,True,True,Derived from a prediction-time timestamp
+od_start_dayofweek,allowed_feature,od_start_time,True,True,Derived from a prediction-time timestamp
+od_start_month,allowed_feature,od_start_time,True,True,Derived from a prediction-time timestamp
+od_start_is_weekend,allowed_feature,od_start_time,True,True,Derived from a prediction-time timestamp
+cutoff_timestamp_hour,allowed_feature,cutoff_timestamp,True,True,Derived from a prediction-time timestamp
+cutoff_timestamp_dayofweek,allowed_feature,cutoff_timestamp,True,True,Derived from a prediction-time timestamp
+cutoff_timestamp_month,allowed_feature,cutoff_timestamp,True,True,Derived from a prediction-time timestamp
+cutoff_timestamp_is_weekend,allowed_feature,cutoff_timestamp,True,True,Derived from a prediction-time timestamp
+segment_actual_time,forbidden,segment_actual_time,False,False,Leakage blacklist or unvalidated availability
+factor,forbidden,factor,False,False,Leakage blacklist or unvalidated availability
+segment_factor,forbidden,segment_factor,False,False,Leakage blacklist or unvalidated availability
+start_scan_to_end_scan,forbidden,start_scan_to_end_scan,False,False,Leakage blacklist or unvalidated availability
+od_end_time,forbidden,od_end_time,False,False,Leakage blacklist or unvalidated availability
+actual_distance_to_destination,forbidden,actual_distance_to_destination,False,False,Leakage blacklist or unvalidated availability
+segment_osrm_time,forbidden,segment_osrm_time,False,False,Leakage blacklist or unvalidated availability
+segment_osrm_distance,forbidden,segment_osrm_distance,False,False,Leakage blacklist or unvalidated availability
+cutoff_factor,forbidden,cutoff_factor,False,False,Leakage blacklist or unvalidated availability
+delay_ratio,forbidden,delay_ratio,False,False,Leakage blacklist or unvalidated availability

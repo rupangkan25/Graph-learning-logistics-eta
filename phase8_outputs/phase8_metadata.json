@@ -1,0 +1,28 @@
+{
+  "proxy_threshold": 1.2,
+  "minimum_corridor_observations": 10,
+  "hub_score_weights": {
+    "structural": 0.35,
+    "burden": 0.3,
+    "affected_volume": 0.25,
+    "chronicity": 0.1
+  },
+  "corridor_score_weights": {
+    "burden": 0.45,
+    "volume": 0.25,
+    "chronicity": 0.2,
+    "severity": 0.1
+  },
+  "structural_graph_source": "phase5 training-history graph",
+  "observed_statistics_source": "phase5 canonical OD-leg graph-feature dataset",
+  "model_derived_estimates_used": false,
+  "contractual_sla_or_revenue_claims": false,
+  "totals": {
+    "od_legs": 26369,
+    "facilities": 1657,
+    "corridors": 2783,
+    "delayed_legs": 25005,
+    "delayed_rate": 0.9482725928173233,
+    "burden_minutes": 2436147.8
+  }
+}

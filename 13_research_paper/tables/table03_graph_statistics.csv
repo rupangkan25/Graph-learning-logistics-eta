@@ -1,0 +1,8 @@
+statistic,value
+Full graph nodes,1657.0
+Full directed edges,2783.0
+Training-history nodes,1539.0
+Training-history directed edges,2388.0
+Weak components,64.0
+Strong components,545.0
+Density,0.0010142157848856703

@@ -1,0 +1,39 @@
+column,status,reason
+od_leg_id,metadata_only,"Provenance, grouping, split, or audit"
+trip_uuid,metadata_only,"Provenance, grouping, split, or audit"
+_raw_row_index,metadata_only,"Provenance, grouping, split, or audit"
+data,metadata_only,"Provenance, grouping, split, or audit"
+split,metadata_only,"Provenance, grouping, split, or audit"
+trip_creation_time,metadata_only,"Provenance, grouping, split, or audit"
+od_start_time,metadata_only,"Provenance, grouping, split, or audit"
+cutoff_timestamp,metadata_only,"Provenance, grouping, split, or audit"
+actual_time,target_only,Never used as an input feature
+osrm_time,allowed_feature,Frozen prediction-time feature contract
+osrm_distance,allowed_feature,Frozen prediction-time feature contract
+route_type,allowed_feature,Frozen prediction-time feature contract
+source_center,allowed_feature,Frozen prediction-time feature contract
+destination_center,allowed_feature,Frozen prediction-time feature contract
+route_schedule_uuid,allowed_feature,Frozen prediction-time feature contract
+is_cutoff,allowed_feature,Frozen prediction-time feature contract
+trip_creation_hour,allowed_feature,Frozen prediction-time feature contract
+trip_creation_dayofweek,allowed_feature,Frozen prediction-time feature contract
+trip_creation_month,allowed_feature,Frozen prediction-time feature contract
+trip_creation_is_weekend,allowed_feature,Frozen prediction-time feature contract
+od_start_hour,allowed_feature,Frozen prediction-time feature contract
+od_start_dayofweek,allowed_feature,Frozen prediction-time feature contract
+od_start_month,allowed_feature,Frozen prediction-time feature contract
+od_start_is_weekend,allowed_feature,Frozen prediction-time feature contract
+cutoff_timestamp_hour,allowed_feature,Frozen prediction-time feature contract
+cutoff_timestamp_dayofweek,allowed_feature,Frozen prediction-time feature contract
+cutoff_timestamp_month,allowed_feature,Frozen prediction-time feature contract
+cutoff_timestamp_is_weekend,allowed_feature,Frozen prediction-time feature contract
+segment_actual_time,forbidden_absent,Leakage blacklist or unvalidated availability
+factor,forbidden_absent,Leakage blacklist or unvalidated availability
+segment_factor,forbidden_absent,Leakage blacklist or unvalidated availability
+start_scan_to_end_scan,forbidden_absent,Leakage blacklist or unvalidated availability
+od_end_time,forbidden_absent,Leakage blacklist or unvalidated availability
+actual_distance_to_destination,forbidden_absent,Leakage blacklist or unvalidated availability
+segment_osrm_time,forbidden_absent,Leakage blacklist or unvalidated availability
+segment_osrm_distance,forbidden_absent,Leakage blacklist or unvalidated availability
+cutoff_factor,forbidden_absent,Leakage blacklist or unvalidated availability
+delay_ratio,forbidden_absent,Leakage blacklist or unvalidated availability

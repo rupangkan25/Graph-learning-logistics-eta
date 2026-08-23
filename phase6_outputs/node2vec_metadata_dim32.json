@@ -1,0 +1,16 @@
+{
+  "node_count": 1539,
+  "pair_count": 552774,
+  "walks_per_node": 4,
+  "walk_length": 24,
+  "context_window": 4,
+  "p": 1.0,
+  "q": 1.0,
+  "negative_samples": 5,
+  "epochs": 3,
+  "seed": 42,
+  "dimension": 32,
+  "graph_source": "phase5 training-history graph",
+  "graph_nodes": 1539,
+  "graph_edges": 2388
+}

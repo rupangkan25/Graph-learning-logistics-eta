@@ -1,0 +1,27 @@
+{
+  "phase": 10,
+  "matched_od_pairs": 23,
+  "route_counts": {
+    "FTL": 13940,
+    "Carting": 12429
+  },
+  "observed_matched_difference": {
+    "mean": 3.095527223006852,
+    "lower_95": -5.778132558785104,
+    "upper_95": 13.797211274233,
+    "lower_90": -4.577839784772178,
+    "upper_90": 11.971579066260803
+  },
+  "volume_weighted_difference_ftl_minus_carting_minutes": 209.06646608980043,
+  "model": "Phase 7 selected GraphSAGE",
+  "model_derived_estimates_used": true,
+  "model_prediction_contract": "same frozen graph features; route_type toggled counterfactually",
+  "decision_margin_minutes": 5.0,
+  "conclusion": "No causal FTL or Carting preference can be established; use the framework as decision support only when matched evidence and model direction agree.",
+  "overall_framework": {
+    "decision": "No confident recommendation",
+    "predicted_time_difference_minutes": 13.938031196594238,
+    "evidence_strength": "insufficient",
+    "reason": "Only 23 matched OD pairs; pair-level evidence is observational and does not establish a causal route-type preference"
+  }
+}

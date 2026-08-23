@@ -1,0 +1,7 @@
+item,assumption_or_limitation,impact,validation_data_needed
+Delay proxy,actual_time / osrm_time > 1.20 is a challenge-defined diagnostic proxy,Does not establish contractual lateness or customer harm,"SLA definitions, promised timestamps, actual delivery commitments"
+Burden construction,"Burden uses max(actual_time - 1.20*osrm_time, 0)",Exposure proxy; not a causal decomposition of delay,stage-level dwell and delay-reason fields
+Scenario reduction,10/20/30% reduction is proportional and immediately realized,"Counterfactual only; no implementation cost, capacity, or substitution effects modeled","pilot results, capacity constraints, rerouting effects, operating cost"
+Hub attribution,An incident OD leg is attributed to both endpoints when ranking hubs,Hub burdens overlap and must not be summed as independent network totals,event-level facility dwell and handoff attribution
+Route-type intervention,Limited same-OD FTL/Carting overlap prevents causal comparison,Route-type shift is hypothesis-only,matched same-OD experiments or robust observational controls
+Financial impact,"Shipment value, penalty, retention, and cost fields are absent",Revenue-at-risk and ROI cannot be calculated,"shipment value, margin, SLA penalty, cancellation, and intervention cost data"

@@ -1,0 +1,6 @@
+check,status,detail
+graph_source,PASS,training-history graph only
+target_updates_to_graph,PASS,none; targets used only by supervised train loss
+future_or_test_targets,PASS,not used
+forbidden_features,PASS,none in frozen Phase 5 edge feature set
+raw_row_index,PASS,"provenance only, not a feature"
