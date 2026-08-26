@@ -112,11 +112,11 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite. The current package command is `npm run dev`; the app uses static validated artifacts under `12_network_intelligence_app/public/data`.
+Open the local URL printed by Vite. The current package command is `npm run dev`; the app uses static validated artefacts under `12_network_intelligence_app/public/data`.
 
 ### C. Research paper
 
-The formal paper is available at [`13_research_paper/paper.pdf`](13_research_paper/paper.pdf). To regenerate its figures and PDF after restoring the required local artifacts:
+The formal paper is available at [`13_research_paper/paper.pdf`](13_research_paper/paper.pdf). To regenerate its figures and PDF after restoring the required local artefacts:
 
 ```powershell
 python 13_research_paper/generate_paper.py
