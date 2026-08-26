@@ -88,7 +88,9 @@ The Phase 12 application demonstrates:
 - hypothetical 10%, 20%, and 30% burden-reduction scenarios;
 - FTL versus Carting evidence and uncertainty.
 
-No deployed URL is provided. Run locally using the instructions below.
+**Live demo:** [Graph Learning for Network-Aware ETA Prediction](https://graphbasednetworkintelligence.vercel.app/)
+
+You can also run the application locally using the instructions below.
 
 ## How to Run
 
